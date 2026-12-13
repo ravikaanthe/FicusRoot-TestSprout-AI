@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "us.ficusroot/testsprout",
+  "title": "TestSprout AI Free",
+  "description": "MCP server + skills that help your AI assistant set up, write and report on Playwright tests.",
+  "version": "0.1.0",
+  "websiteUrl": "https://ficusroot.us",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@ficusroot/testsprout",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "npx",
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "setup",
+          "description": "Run once to install and connect your AI tools"
+        }
+      ]
+    }
+  ]
+}

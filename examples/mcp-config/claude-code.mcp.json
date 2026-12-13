@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ficusroot": {
+      "command": "node",
+      "args": ["C:\\Users\\YOU\\AppData\\Local\\FicusRoot\\toolkit\\dist\\src\\index.js"],
+      "env": {
+        "FICUSROOT_ALLOWED_HOSTS": "localhost,127.0.0.1"
+      }
+    }
+  }
+}

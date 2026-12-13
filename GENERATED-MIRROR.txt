@@ -1,0 +1,3 @@
+This folder is a generated mirror of the Free edition, produced by scripts/stage-packaging.mjs
+in the private repository. Do not edit it by hand; changes belong in the private repo and are
+re-staged. It contains no Pro code, Pro skills, or secrets - the staging audit enforces that.

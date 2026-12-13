@@ -1,0 +1,52 @@
+{
+  "name": "@ficusroot/testsprout",
+  "version": "0.1.0",
+  "description": "TestSprout AI Free by FicusRoot: MCP server + skills that help your AI assistant set up, write and report on Playwright tests (independent product, not affiliated with Microsoft or Playwright)",
+  "license": "MIT",
+  "homepage": "https://ficusroot.us",
+  "author": "FicusRoot (https://ficusroot.us)",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "playwright",
+    "testing",
+    "test-automation",
+    "ai",
+    "claude-code",
+    "copilot",
+    "cursor"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "testsprout": "dist/src/cli/ficusroot.js",
+    "ficusroot": "dist/src/cli/ficusroot.js",
+    "testsprout-mcp": "dist/src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@playwright/test": "1.65.1",
+    "zod": "4.6.7"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "private": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/test/free-smoke.test.js",
+    "doctor": "node dist/src/cli/ficusroot.js doctor",
+    "start": "node dist/src/index.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "26.6.6",
+    "eslint": "10.15.0",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.73.0"
+  }
+}

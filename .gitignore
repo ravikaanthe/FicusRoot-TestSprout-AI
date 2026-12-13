@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+.tmp-test/
+.ficusroot/
+test-results/
+playwright-report/
+*.log
+.env
+.env.*
+!.env.example
+
+# Never commit signing keys
+*.private.pem
+private-key*
+keys/
