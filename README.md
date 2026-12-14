@@ -31,11 +31,7 @@ Any MCP-capable assistant or IDE. Examples people use: Claude Code, GitHub Copil
 
 ## Manual MCP JSON (copy-paste)
 
-The installer connects your AI tools for you. Prefer to do it by hand? After installing the zip above, open your tool below, copy its JSON into that tool's MCP config file, then restart the tool.
-
-> ⚠️ **Replace `YOU` with your own Windows username** (your folder under `C:\Users\`), and keep the double backslashes. That path is where the installer puts the toolkit on Windows (`%LOCALAPPDATA%\FicusRoot\toolkit`). On macOS/Linux the installer uses a different folder: replace the whole `args` path with `"/Users/YOU/.ficusroot/toolkit/dist/src/index.js"` (macOS) or `"/home/YOU/.ficusroot/toolkit/dist/src/index.js"` (Linux) — `~` and `$HOME` do **not** expand inside JSON, so write the full path.
->
-> If the config file already has other servers, add only the `"ficusroot": { … }` entry inside the existing block — don't replace the whole file.
+The installer connects your AI tools for you. Prefer to do it by hand? After installing the zip above, open your tool below, copy its JSON into that tool's MCP config file, then restart the tool. Replace `YOU` in the path with your own username.
 
 <details>
 <summary><b>Claude Code</b> — <code>.mcp.json</code> in your project root (project-scoped)</summary>
